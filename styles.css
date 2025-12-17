@@ -1,0 +1,14 @@
+/* State 1: Focus (Highlight ON, Hide Old ON) */
+body.mode-1 .hn-new-comment {
+    background-color: #50d42cd0 !important;
+    border-left: 3px solid #50d42cd0;
+}
+body.mode-1 .hn-old-thread {
+    display: none !important;
+}
+
+/* State 2: Context (Highlight ON, Show All) */
+body.mode-2 .hn-new-comment {
+    background-color: #50d42cd0 !important; 
+    border-left: 3px solid #50d42cd0;
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "HN Thread Tracker",
+  "version": "2.0",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://news.ycombinator.com/*"],
+  "action": {
+    "default_title": "Cycle View Mode"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "cycle-mode": {
+      "suggested_key": {
+        "default": "Alt+Shift+H",
+        "mac": "Alt+Shift+H"
+      },
+      "description": "Cycle Highlight New / Highlight New & Hide Old"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://news.ycombinator.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
